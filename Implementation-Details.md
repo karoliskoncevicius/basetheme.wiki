@@ -9,7 +9,7 @@ Under the hood this library utilises two hooks implemented in the `plot.new()` f
 Currently 3 types of parameters can be implemented within themes:
 
 1. A subset of `par()` arguments that apply to single plots as opposed to multiple plots (like `mfrow`).
-2. Additional parameters specifying the border to be drawn around the plots (parameters starting with `rect.`)
+2. Additional parameters specifying the border drawn around the plot (parameters starting with `rect.`)
 3. Palette settings (parameters starting with `palette.`)
 
 The best way to obtain all available parameters is by inspecting the internal structure of implemented themes like so:
